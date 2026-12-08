@@ -4,4 +4,4 @@
 
 # Prediction: Solana's Lowest Price in the Next 24 Hours — Entry
 
-`main.py` writes the predicted 24-hour-low SOL line to `/output/entry.txt` for this make.fun bounty. The price was predicted from Binance daily-low data as of Dec 8, 2026; the program itself is offline by the competition rules.
+`main.py` writes the predicted 24-hour-low SOL line to `/output/entry.txt` for this make.fun bounty. The price was predicted from Binance daily-low data as of Dec 8, 2026; the program itself is offline (rule: everything the entry runs must ship in this repository) by the competition rules.
